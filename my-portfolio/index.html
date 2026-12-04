@@ -6,7 +6,7 @@
 
     <title>Abdulrauf Babajide Raifu | Full-Stack Developer</title>
 
-    <meta name="description" content="Personal portfolio of Abdulrauf Babajide Raifu, a Full-Stack Developer with an interest in Artificial Intelligence.">
+    <meta name="description" content="Personal portfolio of Abdulrauf Babajide Raifu, a Full-Stack Developer with an interest in Artificial Intelligence">
 
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
@@ -26,6 +26,16 @@
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="nav-right">
+                <a href="https://github.com/Stainless334" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+            </div>
         </nav>
     </header>
 
@@ -33,49 +43,84 @@
 
         <!-- Hero Section -->
         <section id="home" class="hero">
-            <p class="greeting">HELLO, I'M</p>
+            <div class="hero-left">
+                <p class="greeting">HELLO, I'M</p>
 
-            <h1>Abdulrauf Babajide Raifu</h1>
+                <h1>Abdulrauf Babajide Raifu</h1>
 
-            <h2>Full-Stack Developer & AI Enthusiast</h2>
+                <h2>Full-Stack Developer & AI Enthusiast</h2>
 
-            <p class="hero-description">
-                I build practical digital solutions and explore
-                how technology and artificial intelligence can
-                solve real-world problems.
-            </p>
+                <p class="hero-description">
+                    I build practical digital solutions and explore
+                    how technology and artificial intelligence can
+                    solve real-world problems.
+                </p>
 
-            <div class="hero-buttons">
-                <a href="#projects" class="btn primary-btn">
-                    View Projects
-                </a>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">
+                        View Projects
+                    </a>
 
-                <a href="#contact" class="btn secondary-btn">
-                    Contact Me
-                </a>
+                    <a href="#contact" class="btn secondary-btn">
+                        Contact Me
+                    </a>
 
-                <a href="https://github.com/Stainless334"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="btn btn-outline">
-                    View GitHub
-                </a>
+                    <a href="https://github.com/Stainless334"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-outline">
+                        View GitHub
+                    </a>
+                </div>
+
+                <!-- Floating code editor -->
+                <div class="code-editor">
+                    <span>function solve() { ⚡ }</span>
+                </div>
             </div>
+
+            <div class="hero-portrait">
+                    <img src="assets/images/profile picture.png" alt="Abdulrauf Babajide Raifu - Full-Stack Developer" style="width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                </div>
         </section>
 
         <!-- About Section -->
         <section id="about" class="section">
-            <h2>About Me</h2>
+            <h2>Turning Ideas Into Impact</h2>
 
             <p>
                 I'm a developer passionate about building useful
                 applications, solving problems through technology,
                 and continuously expanding my knowledge of software
                 development and artificial intelligence.
-
-                I enjoy turning ideas into functional applications
-                while improving my problem-solving and development skills.
             </p>
+
+            <div class="about-cards">
+                <div class="about-card">
+                    <span>Clean Code</span>
+                    <p>
+                        I follow best practices and clean architecture
+                        to create maintainable and scalable software.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <span>Creative Solutions</span>
+                    <p>
+                        I approach problems with creative thinking,
+                        building digital solutions that are both functional
+                        and elegant.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <span>Always Learning</span>
+                    <p>
+                        I constantly explore new technologies and
+                        improve my problem-solving skills.
+                    </p>
+                </div>
+            </div>
         </section>
 
         <!-- Skills Section -->
@@ -102,13 +147,16 @@
             <div class="projects-container">
 
                 <!-- STAINLESS Quiz -->
-                <article class="project-card">
-
+                <article class="project-card" data-modal="modal-stainless-quiz">
                     <div class="project-header">
                         <h3>STAINLESS Quiz</h3>
                         <span class="project-status">
                             Under Reconstruction
                         </span>
+                    </div>
+
+                    <div class="project-icon">
+                        <img src="assets/images/STAINLESS Quiz .png" alt="STAINLESS Quiz icon" style="width:40px; height:40px;">
                     </div>
 
                     <p>
@@ -127,13 +175,58 @@
                         <span>OpenRouter API</span>
                     </div>
 
-                    <a href="https://github.com/Stainless334"
+                    <a href="https://stainless-quiz.vercel.app/"
                        target="_blank"
                        rel="noopener noreferrer"
                        class="project-link">
-                        View on GitHub →
+                        Live Demo →
                     </a>
 
+                    <a href="https://github.com/Stainless334"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link github-link">
+                        GitHub →
+                    </a>
+                </article>
+
+                <!-- StudentHub -->
+                <article class="project-card" data-modal="modal-studenthub">
+                    <div class="project-header">
+                        <h3>StudentHub</h3>
+                        <span class="project-status">
+                            In Development
+                        </span>
+                    </div>
+
+                    <div class="project-icon">
+                        <img src="assets/images/studenthub-icon.png" alt="StudentHub icon" style="width:40px; height:40px;">
+                    </div>
+
+                    <p>
+                        A personal learning platform designed for students
+                        of all levels and independent learners to organise
+                        their studies, manage courses, explore learning
+                        materials, manage assignments, take notes, plan
+                        their studies, track learning progress, and set
+                        learning goals.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>Vite</span>
+                        <span>JavaScript</span>
+                        <span>React Router</span>
+                        <span>CSS</span>
+                        <span>localStorage</span>
+                    </div>
+
+                    <a href="https://github.com/Stainless334/student-hub"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link github-link">
+                        GitHub →
+                    </a>
                 </article>
 
             </div>
@@ -141,27 +234,76 @@
 
         <!-- Contact Section -->
         <section id="contact" class="section contact">
-            <h2>Let's Connect</h2>
-
-            <p>
-                Have an opportunity, project, or idea?
-                I'd love to hear from you.
-            </p>
-
-            <a href="mailto:raifubabajide@gmail.com"
-               class="btn primary-btn">
-                Send Me an Email
-            </a>
-
-            <a href="https://github.com/Stainless334"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="contact-link">
-                GitHub
-            </a>
+            <div class="contact-container">
+                <div class="contact-heading">
+                    <h2>Let's Build Something Great Together.</h2>
+                    <p class="contact-intro">A short, welcoming description inviting recruiters, developers and potential collaborators to contact me.</p>
+                </div>
+                <div class="contact-left">
+                    <div class="contact-badge">
+                        <span class="contact-badge-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20 4s-.5 3-1.5 3-1.5-3-1.5-3m8 8.5v-9.5c0-1.22-.78-2-2-2h-5.5l3.153-4.3H12l2.427 3.32a2 2 0 0 0 1.895 1.12l2.986 1.1h1l1.06 1.45c.5.69.31 1.43-.94 1.95l-3.116.907-1.826 1.25a12.02 12.02 0 0 0-.5 2.05l-.313 1.67-2.018-1.75a12.04 12.04 0 0 0-1.07-.22l-1.825.55a12.03 12.03 0 0 0-.03 2.17l2.174 3.057a8.06 8.06 0 0 1-1.087.6c-.787 0-1.478-.26-2.117-.63-.533-.3-1.01-1.01-1.35-1.43l-1.75-3.073A12.03 12.03 0 0 0 4 16.5v9.5c0 1.22.78 2 2 2h9.5l-3.366 4.6H20c1.22 0 2-.78 2-2z"/>
+                            </svg>
+                        </span>
+                        <span class="contact-badge-text">raifubabajide@gmail.com</span>
+                    </div>
+                    <a href="mailto:raifubabajide@gmail.com" class="contact-email-btn">Send Me a Message</a>
+                </div>
+                <div class="contact-right">
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 7.369 4.5 9.517-.914.637-.872.875-1.029.182-.15.798-.05 1.01.284 1.36 1.815.886 2.212 1.66 3.274 2.88 2.88 2.212 1.66 3.274 1.1 2.212.624 0 .988-.2 1.28-.5 1.36-.5 1.082-.5 1.823-.5 2.318 0 1.538.33 2.34.978 3.177 1.815.545 2.285 1.227 2.88 2.06 2.534 1.515-1.088 2.588-1.17 3.175-2.432-.176-.62-.06-1.292.24-1.95 1.08 1.418 2.72 1.66 4.258 1.36 1.534-1.088 2.72-1.36 4.06-1.36 1.333 0 2.606.52 3.717 1.5 2.21.885 1.815 1.234 2.97 2.06 3.187 1.87 1.017 1.834 1.582 2.937 2.05 1.868 1.936 3.25 3.397 3.937 2.8.467 5.127 1.61 5.5 3.937 1.1 7.934 2.21 4.253 3.09 1.187.08 2.285.02 3.274-.196 2.172-.676 3.927-1.83 3.927-4.05 0-4.727-3.387-4.727-7.022 0-4.392 3.08-7.967 7.017-7.957 4.717-1.027 8.457 1.827 8.457 5.152 0 2.362-.517 4.445-1.388 6.175-1.01 2.555-2.37 4.905-3.71 6.775-1.225 1.06-.86 1.337-1.908 1.337-3.063 0-1.268-.52-2.35-1.538-3.225l-.565.355-3.22 2.087a8.114 8.114 0 0 0 1.03 3.05zM12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 9.5c-2.48 0-4.5 2.02-4.5 4.5S3.52 16.5 6 16.5s4.5-2.02 4.5-4.5S8.48 9 6 9z"/>
+                            </svg>
+                        </div>
+                        <span class="contact-card-text">GitHub</span>
+                    </div>
+                    <a href="https://github.com/Stainless334" target="_blank" rel="noopener noreferrer" class="contact-github-btn">GitHub Profile</a>
+                </div>
+            </div>
         </section>
 
     </main>
+
+    <!-- Project Modals -->
+    <div id="modal-stainless-quiz" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>STAINLESS Quiz</h2>
+            <p>An AI-powered quiz application that generates personalised quizzes based on selected topics, difficulty levels, and question counts. It includes automated grading and explanations to help users understand their results.</p>
+            <div class="modal-tech">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>JavaScript</span>
+                <span>SQLite</span>
+                <span>OpenRouter API</span>
+            </div>
+            <div style="margin: 20px 0;">
+                <a href="https://stainless-quiz.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn primary-btn">Live Demo</a>
+                <a href="https://github.com/Stainless334" target="_blank" rel="noopener noreferrer" class="btn secondary-btn">GitHub</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-studenthub" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>StudentHub</h2>
+            <p>A personal learning platform designed for students of all levels and independent learners to organise their studies, manage courses, explore learning materials, manage assignments, take notes, plan their studies, track learning progress, and set learning goals.</p>
+            <div class="modal-tech">
+                <span>React</span>
+                <span>Vite</span>
+                <span>JavaScript</span>
+                <span>React Router</span>
+                <span>CSS</span>
+                <span>localStorage</span>
+            </div>
+            <div style="margin: 20px 0;">
+                <a href="https://github.com/Stainless334/student-hub" target="_blank" rel="noopener noreferrer" class="btn primary-btn">GitHub Repository</a>
+            </div>
+        </div>
+    </div>
 
     <!-- Footer -->
     <footer>
